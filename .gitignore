@@ -9,3 +9,4 @@ atex_standard_site-*.tar
 .envrc
 .direnv
 /priv/dets/
+.dexter*
